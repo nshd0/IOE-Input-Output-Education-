@@ -1,0 +1,8 @@
+{
+  "name": "IOE - Input Output Education",
+  "description": "Agentic AI education platform for Indian K-12 schools, featuring TeacherOS for lesson planning and assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
